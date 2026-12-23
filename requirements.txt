@@ -1,0 +1,6 @@
+datasets
+gradio
+numpy
+pandas
+scikit-learn
+sentence-transformers
